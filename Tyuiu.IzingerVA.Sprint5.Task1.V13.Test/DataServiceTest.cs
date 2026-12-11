@@ -11,7 +11,7 @@ namespace Tyuiu.IzingerVA.Sprint5.Task1.V13.Test
         [TestMethod]
         public void CheckedExistsFile()
         {
-            DataService ds = new DataService();
+            DataService ds = new DataService(); 
             string path = ds.SaveToFileTextData(-5, 5);
 
             FileInfo fileInfo = new FileInfo(path);
