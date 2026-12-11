@@ -16,7 +16,7 @@ namespace Tyuiu.IzingerVA.Sprint5.Task7.V19.Lib
                 File.Delete(pathSaveFile);
             }
 
-            string text = File.ReadAllText(path);
+            string text = File.ReadAllText(path); 
             text = text.Replace("сс", "");
             File.WriteAllText(pathSaveFile, text);
 
