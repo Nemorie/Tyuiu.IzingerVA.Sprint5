@@ -10,7 +10,7 @@ namespace Tyuiu.IzingerVA.Sprint5.Task0.V28.Lib
         {
             string path = Path.Combine(Path.GetTempPath(), "OutPutFileTask0.txt");
             double y = x * Math.Sqrt(x + 3);
-            y = Math.Round(y, 3); 
+            y = Math.Round(y, 3);
             File.WriteAllText(path, Convert.ToString(y));
             return path;
         }
