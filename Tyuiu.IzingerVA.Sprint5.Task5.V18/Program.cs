@@ -32,7 +32,7 @@ namespace Tyuiu.IzingerVA.Sprint5.Task5.V18
             string path = Path.Combine(Path.GetTempPath(), "InPutDataFileTask5V18.txt");
             if (!File.Exists(path))
             {
-                File.WriteAllText(path, "4 11 2.5 15 102 -8 2");
+                File.WriteAllText(path, "4 11.2 2.5 15 102 -8 2");
             }
             Console.WriteLine("Данные находятся в файле: " + path);
 

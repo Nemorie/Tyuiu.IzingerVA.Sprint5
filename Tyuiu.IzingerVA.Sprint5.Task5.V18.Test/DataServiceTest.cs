@@ -13,10 +13,10 @@ namespace Tyuiu.IzingerVA.Sprint5.Task5.V18.Test
             DataService ds = new DataService();
 
             string path = Path.Combine(Path.GetTempPath(), "InPutDataFileTask5V18.txt");
-            File.WriteAllText(path, "4 11 2.5 15 102 -8 2");
+            File.WriteAllText(path, "4 11.2 2.5 15 102 -8 2");
 
             double res = ds.LoadFromDataFile(path);
-            double wait = 165;
+            double wait = 168;
 
             Assert.AreEqual(wait, res);
         }

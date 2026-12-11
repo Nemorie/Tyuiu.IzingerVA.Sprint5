@@ -23,7 +23,7 @@ namespace Tyuiu.IzingerVA.Sprint5.Task5.V18.Lib
                         string token = parts[i].Replace(',', '.');
                         if (double.TryParse(token, NumberStyles.Any, CultureInfo.InvariantCulture, out double number))
                         {
-                            if (number % 1 == 0 && Math.Abs(number) >= 10 && Math.Abs(number) <= 99)
+                            if (Math.Abs(number) >= 10 && Math.Abs(number) < 100)
                             {
                                 res *= number;
                                 found = true;
