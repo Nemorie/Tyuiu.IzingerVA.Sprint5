@@ -31,7 +31,7 @@ namespace Tyuiu.IzingerVA.Sprint5.Task7.V19
             string path = Path.Combine(Path.GetTempPath(), "InPutDataFileTask7V19.txt");
             if (!File.Exists(path))
             {
-                File.WriteAllText(path, "Класс и трасса в России.");
+                File.WriteAllText(path, "Ссловарные сслова сс удвоенной ссогласной нн");
             }
             Console.WriteLine("Данные находятся в файле: " + path);
 

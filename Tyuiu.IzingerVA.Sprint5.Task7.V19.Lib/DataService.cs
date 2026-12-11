@@ -1,3 +1,4 @@
+using System;
 using System.IO;
 using tyuiu.cources.programming.interfaces.Sprint5;
 
@@ -16,8 +17,8 @@ namespace Tyuiu.IzingerVA.Sprint5.Task7.V19.Lib
                 File.Delete(pathSaveFile);
             }
 
-            string text = File.ReadAllText(path); 
-            text = text.Replace("сс", "");
+            string text = File.ReadAllText(path);
+            text = text.Replace("сс", "", StringComparison.OrdinalIgnoreCase);
             File.WriteAllText(pathSaveFile, text);
 
             return pathSaveFile;

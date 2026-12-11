@@ -13,7 +13,7 @@ namespace Tyuiu.IzingerVA.Sprint5.Task7.V19.Test
             DataService ds = new DataService();
 
             string path = Path.Combine(Path.GetTempPath(), "InPutDataFileTask7V19.txt");
-            File.WriteAllText(path, "Класс и трасса в России.");
+            File.WriteAllText(path, "Ссловарные сслова сс удвоенной ссогласной нн");
 
             string savePath = ds.LoadDataAndSave(path);
             FileInfo fileInfo = new FileInfo(savePath);
@@ -21,7 +21,7 @@ namespace Tyuiu.IzingerVA.Sprint5.Task7.V19.Test
             bool wait = true;
 
             Assert.AreEqual(wait, fileExists);
-            Assert.AreEqual("Кла и траа в Роии.", File.ReadAllText(savePath));
+            Assert.AreEqual("ловарные лова  удвоенной огласной нн", File.ReadAllText(savePath));
         }
     }
 }
